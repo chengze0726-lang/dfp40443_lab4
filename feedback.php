@@ -3,6 +3,7 @@ require_once __DIR__ . '/security.php';
 $errors = [];
 $success = false;
 $name = trim((string) filter_input(INPUT_POST, 'name'));
+$email = trim((string) filter_input(INPUT_POST, 'email'));
 $rating = filter_input(INPUT_POST, 'rating', FILTER_VALIDATE_INT, [
  'options' => ['min_range' => 1, 'max_range' => 5],
 ]);
